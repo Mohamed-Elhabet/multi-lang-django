@@ -1,0 +1,4 @@
+django-admin makemessages -l ar
+    . locale/ar/LC_MESSAGES/django.po
+
+django-admin compilemessages
